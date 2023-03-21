@@ -24,5 +24,7 @@ In 22819 hits, I observed the same ~2.65% discrepancy in Dodge Chance from Dodge
 | Parry        | 30.22%   | 30.57% |
 | Hit          | 18.37%   | 15.65% |
 
+
+***
 <a name="1">1</a>: https://web.archive.org/web/20100210040633/http://elitistjerks.com/f31/t29453-combat_ratings_level_80_a/p14/#post1053037  
 <a name="2">2</a>: https://github.com/magey/wotlk-warrior/issues/17
