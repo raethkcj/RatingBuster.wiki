@@ -5,18 +5,16 @@ Since the format of the tests involves pushing regular hits off of the attack ta
 With the template characters and gear available on the WOTLK Classic PTR, I replicated Whitetooth's series of tests with a level 80 Orc Death Knight.
 
 ### Test 1
-#### Goal:
-Is Dodge Rating still bugged, providing its full undiminished value in addition to its diminished value?<sup>[2](#2)</sup>
-#### Method:
-Equipped only the basic tank gear provided on template characters, replicating the stats used in Magey/Char's test and not aiming for any caps. Record hits from level 2 mobs. 
+**Goal**: Is Dodge Rating still bugged, providing its full undiminished value in addition to its diminished value?<sup>[2](#2)</sup>  
+**Method**: Equipped only the basic tank gear provided on template characters, replicating the stats used in Magey/Char's test and not aiming for any caps. Record hits from level 2 mobs. 
 | Stat           | Value |
 |----------------|-------|
 | Defense Rating | 535   |
 | Agility        | 109   |
 | Dodge Rating   | 120   |
 | Parry Rating   | 328   |
-#### Results:
-In 22819 hits, I observed the same ~2.65% discrepancy in Dodge Chance from Dodge Rating observed by Magey and Char.
+
+**Results**: In 22819 hits, I observed the same ~2.65% discrepancy in Dodge Chance from Dodge Rating observed by Magey and Char.
 | Attack Table | Expected | Actual |
 |--------------|----------|--------|
 | Miss         | 24.12%   | 23.77% |
