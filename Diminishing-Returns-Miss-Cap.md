@@ -26,4 +26,3 @@ In 22819 hits, I observed the same ~2.65% discrepancy in Dodge Chance from Dodge
 
 [^1]: https://web.archive.org/web/20100210040633/http://elitistjerks.com/f31/t29453-combat_ratings_level_80_a/p14/#post1053037
 [^2]: https://github.com/magey/wotlk-warrior/issues/17
-
